@@ -1,0 +1,13 @@
+server:
+  port: 8140
+spring:
+  ai:
+    mcp:
+      server:
+        enabled: true
+        name: copywriting-tool-mcp-server
+        version: 1.0.0
+        type: SYNC
+        sse-message-endpoint: /mcp/message
+search-api:
+  api-key: CaKjzTqZmfTUSsn7WcfQ7Jra
